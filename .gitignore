@@ -1,0 +1,12 @@
+# Python Virtual Environments
+.venv_infer/
+venv/
+env/
+
+# Python Cache
+__pycache__/
+*.pyc
+
+# OS generated files
+.DS_Store
+Thumbs.db
